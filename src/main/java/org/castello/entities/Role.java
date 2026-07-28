@@ -1,0 +1,60 @@
+package org.castello.entities;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "ROLE")
+public class Role {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private int ID;
+    private String nom;
+    private Boolean principal;
+
+    @ManyToOne
+    @JoinColumn(name = "Film_id")
+    private Film film;
+
+    @ManyToOne
+    @JoinColumn(name = "Personne_id")
+    private Personne personne;
+
+    public Role() {
+    }
+
+    public int getID() {
+        return ID;
+    }
+
+    public String getNom() {
+        return nom;
+    }
+
+    public void setNom(String nom) {
+        this.nom = nom;
+    }
+
+    public Boolean getPrincipal() {
+        return principal;
+    }
+
+    public void setPrincipal(Boolean principal) {
+        this.principal = principal;
+    }
+
+    public Film getFilm() {
+        return film;
+    }
+
+    public void setFilm(Film film) {
+        this.film = film;
+    }
+
+    public Personne getPersonne() {
+        return personne;
+    }
+
+    public void setPersonne(Personne personne) {
+        this.personne = personne;
+    }
+}

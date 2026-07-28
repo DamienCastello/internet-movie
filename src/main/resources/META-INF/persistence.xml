@@ -6,6 +6,13 @@ https://jakarta.ee/xml/ns/persistence/persistence_3_1.xsd"
              version="3.1">
     <persistence-unit name="internet_movie">
         <class>org.castello.entities.Film</class>
+        <class>org.castello.entities.Genre</class>
+        <class>org.castello.entities.Langue</class>
+        <class>org.castello.entities.LieuNaissance</class>
+        <class>org.castello.entities.LieuTournage</class>
+        <class>org.castello.entities.Pays</class>
+        <class>org.castello.entities.Personne</class>
+        <class>org.castello.entities.Role</class>
 
         <properties>
             <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/internet_movie"/>

@@ -1,0 +1,60 @@
+package org.castello.entities;
+
+import jakarta.persistence.*;
+
+import java.util.ArrayList;
+import java.util.List;
+
+@Entity
+@Table(name = "LIEU_TOURNAGE")
+public class LieuTournage {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private int ID;
+    private String ville;
+    @Column(name = "etat_dept")
+    private String etatDept;
+    private String pays;
+
+    @OneToMany(mappedBy = "lieuTournage")
+    private List<Film> films = new ArrayList<>();
+
+    public LieuTournage() {
+    }
+
+    public int getID() {
+        return ID;
+    }
+
+    public String getVille() {
+        return ville;
+    }
+
+    public void setVille(String ville) {
+        this.ville = ville;
+    }
+
+    public String getEtatDept() {
+        return etatDept;
+    }
+
+    public void setEtatDept(String etatDept) {
+        this.etatDept = etatDept;
+    }
+
+    public String getPays() {
+        return pays;
+    }
+
+    public void setPays(String pays) {
+        this.pays = pays;
+    }
+
+    public List<Film> getFilms() {
+        return films;
+    }
+
+    public void setFilms(List<Film> films) {
+        this.films = films;
+    }
+}
