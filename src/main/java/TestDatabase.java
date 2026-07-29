@@ -6,7 +6,7 @@ import jakarta.persistence.TypedQuery;
 
 import java.util.List;
 
-public class Test_database {
+public class TestDatabase {
     public static void main(String[] args) {
         EntityManagerFactory emf = Persistence.createEntityManagerFactory("internet_movie");
         EntityManager em = emf.createEntityManager();
