@@ -10,7 +10,7 @@ import java.util.List;
 public class Genre {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int ID;
+    private int id;
     private String nom;
 
     @ManyToMany(mappedBy = "genres")
@@ -19,8 +19,8 @@ public class Genre {
     public Genre() {
     }
 
-    public int getID() {
-        return ID;
+    public int getId() {
+        return id;
     }
 
     public String getNom() {

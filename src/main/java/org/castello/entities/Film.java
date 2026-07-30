@@ -9,7 +9,7 @@ import java.util.List;
 @Table(name = "FILM")
 public class Film {
     @Id
-    private String ID;
+    private String id;
     private String nom;
     private Double rating;
     private String plot;
@@ -52,12 +52,12 @@ public class Film {
     public Film() {
     }
 
-    public String getID() {
-        return ID;
+    public String getId() {
+        return id;
     }
 
-    public void setID(String ID) {
-        this.ID = ID;
+    public void setId(String id) {
+        this.id = id;
     }
 
     public String getNom() {
@@ -143,7 +143,7 @@ public class Film {
     @Override
     public String toString() {
         return "Film{" +
-                "ID='" + ID + '\'' +
+                "id='" + id + '\'' +
                 ", nom='" + nom + '\'' +
                 ", rating=" + rating +
                 ", plot='" + plot + '\'' +

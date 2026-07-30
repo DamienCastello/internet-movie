@@ -10,7 +10,7 @@ import java.util.List;
 public class LieuTournage {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int ID;
+    private int id;
     private String ville;
     @Column(name = "etat_dept")
     private String etatDept;
@@ -22,8 +22,8 @@ public class LieuTournage {
     public LieuTournage() {
     }
 
-    public int getID() {
-        return ID;
+    public int getId() {
+        return id;
     }
 
     public String getVille() {

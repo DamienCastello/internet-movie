@@ -7,14 +7,14 @@ import java.util.List;
 @JsonIgnoreProperties(ignoreUnknown = true)   // réglage: ignore les clés inconnues
 public class FilmDto {
 
-    private String id;            // noms de champs EXACTEMENT comme les clés JSON
+    private String id;              // noms de champs EXACTEMENT comme les clés JSON
     private String nom;
-    private String rating;        // String (à cause de "8,7")
+    private String rating;          // String (à cause de "8,7")
     private String plot;
     private String anneeSortie;
-    private String langue;// String aussi
+    private String langue;          // String aussi
     private List<String> genres;
-    private PaysDto pays;
+    private PaysDto pays;           // pays est un objet (il contient nom ET url) → il faut un sous-DTO PaysDto pays
     private LieuTournageDto lieuTournage;
     private List<PersonneDto> realisateurs;
     private List<PersonneDto> castingPrincipal;

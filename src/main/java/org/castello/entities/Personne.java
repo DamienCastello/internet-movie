@@ -10,7 +10,7 @@ import java.util.List;
 @Table(name = "PERSONNE")
 public class Personne {
     @Id
-    private String ID;
+    private String id;
     private String identite;
     @Column(name = "date_naissance")
     private LocalDate dateNaissance;
@@ -28,12 +28,12 @@ public class Personne {
     public Personne() {
     }
 
-    public String getID() {
-        return ID;
+    public String getId() {
+        return id;
     }
 
-    public void setID(String ID) {
-        this.ID = ID;
+    public void setId(String id) {
+        this.id = id;
     }
 
     public String getIdentite() {
@@ -79,7 +79,7 @@ public class Personne {
     @Override
     public String toString() {
         return "Personne{" +
-                "ID='" + ID + '\'' +
+                "id='" + id + '\'' +
                 ", identite='" + identite + '\'' +
                 ", dateNaissance=" + dateNaissance +
                 ", films=" + films +

@@ -1,3 +1,5 @@
+package org.castello;
+
 import org.castello.entities.Film;
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;

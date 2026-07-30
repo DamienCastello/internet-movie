@@ -10,7 +10,7 @@ import java.util.List;
 public class LieuNaissance {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int ID;
+    private int id;
     private String lieu;
 
     @OneToMany(mappedBy = "lieuNaissance")
@@ -19,8 +19,8 @@ public class LieuNaissance {
     public LieuNaissance() {
     }
 
-    public int getID() {
-        return ID;
+    public int getId() {
+        return id;
     }
 
     public String getLieu() {

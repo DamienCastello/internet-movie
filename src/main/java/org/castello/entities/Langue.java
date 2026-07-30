@@ -10,7 +10,7 @@ import java.util.List;
 public class Langue {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int ID;
+    private int id;
     private String nom;
 
     @OneToMany(mappedBy = "langue")
@@ -19,8 +19,8 @@ public class Langue {
     public Langue() {
     }
 
-    public int getID() {
-        return ID;
+    public int getId() {
+        return id;
     }
 
     public String getNom() {
