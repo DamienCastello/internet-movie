@@ -38,4 +38,12 @@ public class Genre {
     public void setFilms(List<Film> films) {
         this.films = films;
     }
+
+    @Override
+    public String toString() {
+        return "Genre{" +
+                "id=" + id +
+                ", nom='" + nom + '\'' +
+                '}';
+    }
 }

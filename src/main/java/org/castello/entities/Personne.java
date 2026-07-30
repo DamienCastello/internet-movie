@@ -82,8 +82,6 @@ public class Personne {
                 "id='" + id + '\'' +
                 ", identite='" + identite + '\'' +
                 ", dateNaissance=" + dateNaissance +
-                ", films=" + films +
-                ", roles=" + roles +
                 ", lieuNaissance=" + lieuNaissance +
                 '}';
     }

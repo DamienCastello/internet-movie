@@ -38,4 +38,12 @@ public class LieuNaissance {
     public void setPersonnes(List<Personne> personnes) {
         this.personnes = personnes;
     }
+
+    @Override
+    public String toString() {
+        return "LieuNaissance{" +
+                "id=" + id +
+                ", lieu='" + lieu + '\'' +
+                '}';
+    }
 }

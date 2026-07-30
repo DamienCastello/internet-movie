@@ -57,4 +57,15 @@ public class LieuTournage {
     public void setFilms(List<Film> films) {
         this.films = films;
     }
+
+    @Override
+    public String toString() {
+        return "LieuTournage{" +
+                "id=" + id +
+                ", ville='" + ville + '\'' +
+                ", etatDept='" + etatDept + '\'' +
+                ", pays='" + pays + '\'' +
+                ", films=" + films +
+                '}';
+    }
 }

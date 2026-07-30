@@ -148,12 +148,6 @@ public class Film {
                 ", rating=" + rating +
                 ", plot='" + plot + '\'' +
                 ", anneeSortie=" + anneeSortie +
-                ", roles=" + roles +
-                ", lieuTournage=" + lieuTournage +
-                ", pays=" + pays +
-                ", langue=" + langue +
-                ", realisateurs=" + realisateurs +
-                ", genres=" + genres +
                 '}';
     }
 }

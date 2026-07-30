@@ -57,4 +57,15 @@ public class Role {
     public void setPersonne(Personne personne) {
         this.personne = personne;
     }
+
+    @Override
+    public String toString() {
+        return "Role{" +
+                "id=" + id +
+                ", nom='" + nom + '\'' +
+                ", principal=" + principal +
+                ", film=" + film +
+                ", personne=" + personne +
+                '}';
+    }
 }
