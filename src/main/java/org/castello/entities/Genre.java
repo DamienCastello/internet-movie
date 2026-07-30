@@ -5,6 +5,7 @@ import jakarta.persistence.*;
 import java.util.ArrayList;
 import java.util.List;
 
+/** Entité de référence : un genre de film, unique par son nom. */
 @Entity
 @Table(name = "GENRE")
 public class Genre {

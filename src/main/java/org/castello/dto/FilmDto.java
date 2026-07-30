@@ -4,6 +4,12 @@ import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
 import java.util.List;
 
+/**
+ * Représentation « miroir » d'un film du fichier JSON, remplie par Jackson lors du parsing.
+ * <p>Les valeurs sont conservées telles quelles (types bruts, ex. {@code rating} et
+ * {@code anneeSortie} en {@code String}) ; la conversion vers les vrais types se fait
+ * ensuite lors du mapping vers les entités.</p>
+ */
 @JsonIgnoreProperties(ignoreUnknown = true)   // réglage: ignore les clés inconnues
 public class FilmDto {
 

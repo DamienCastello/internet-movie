@@ -2,6 +2,7 @@ package org.castello.dto;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
+/** DTO miroir du bloc « naissance » du JSON (date et lieu, au format texte brut). */
 @JsonIgnoreProperties(ignoreUnknown = true)
 public class NaissanceDto {
     private String dateNaissance;   // String brut : "March 15 1954 "

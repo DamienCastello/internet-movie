@@ -5,6 +5,7 @@ import jakarta.persistence.*;
 import java.util.ArrayList;
 import java.util.List;
 
+/** Entité de référence : un pays, unique par son nom. */
 @Entity
 @Table(name = "PAYS")
 public class Pays {

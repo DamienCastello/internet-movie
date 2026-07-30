@@ -5,6 +5,7 @@ import jakarta.persistence.*;
 import java.util.ArrayList;
 import java.util.List;
 
+/** Entité de référence : un lieu de tournage (ville, état/département, pays). */
 @Entity
 @Table(name = "LIEU_TOURNAGE")
 public class LieuTournage {

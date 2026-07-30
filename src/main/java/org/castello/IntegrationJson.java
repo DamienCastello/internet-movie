@@ -13,7 +13,13 @@ import java.io.File;
 import java.io.IOException;
 import java.util.List;
 
+/** Point d'entrée de l'import : parse {@code films.json} et le charge en base via {@link IntegrationService}. */
 public class IntegrationJson {
+    /**
+     * Lit le fichier JSON des films et lance leur intégration en base.
+     * @param args non utilisé
+     * @throws IOException si le fichier JSON est introuvable ou illisible
+     */
     public static void main(String[] args) throws IOException {
         ObjectMapper mapper = new ObjectMapper();
         var type = mapper.getTypeFactory().constructCollectionType(List.class, FilmDto.class);

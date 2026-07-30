@@ -2,6 +2,7 @@ package org.castello.dto;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
+/** DTO miroir d'une personne du JSON (acteur ou réalisateur) : identifiant, nom et naissance. */
 @JsonIgnoreProperties(ignoreUnknown = true)
 public class PersonneDto {
     private String id;

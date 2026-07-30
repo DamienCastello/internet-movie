@@ -2,6 +2,10 @@ package org.castello.entities;
 
 import jakarta.persistence.*;
 
+/**
+ * Entité-association entre un {@link Film} et une {@link Personne} : le personnage joué
+ * ({@code nom}) et l'appartenance au casting principal ({@code principal}).
+ */
 @Entity
 @Table(name = "ROLE")
 public class Role {

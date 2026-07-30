@@ -5,6 +5,7 @@ import jakarta.persistence.*;
 import java.util.ArrayList;
 import java.util.List;
 
+/** Entité de référence : un lieu de naissance, unique par son libellé. */
 @Entity
 @Table(name = "LIEU_NAISSANCE")
 public class LieuNaissance {

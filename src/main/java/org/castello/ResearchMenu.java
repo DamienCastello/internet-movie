@@ -10,7 +10,12 @@ import org.castello.entities.Personne;
 import java.util.List;
 import java.util.Scanner;
 
+/** Application console : menu interactif de recherche dans la base de films (Tâche 4). */
 public class ResearchMenu {
+    /**
+     * Affiche le menu et exécute la recherche choisie par l'utilisateur jusqu'à ce qu'il quitte.
+     * @param args non utilisé
+     */
     public static void main(String[] args) {
         EntityManagerFactory emf = Persistence.createEntityManagerFactory("internet_movie");
         EntityManager em = emf.createEntityManager();

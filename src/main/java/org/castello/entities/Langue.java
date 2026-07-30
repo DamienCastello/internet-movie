@@ -5,6 +5,7 @@ import jakarta.persistence.*;
 import java.util.ArrayList;
 import java.util.List;
 
+/** Entité de référence : une langue, unique par son nom. */
 @Entity
 @Table(name = "LANGUE")
 public class Langue {

@@ -5,6 +5,11 @@ import jakarta.persistence.*;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Entité représentant un film. Clé primaire : l'identifiant IMDB ({@code tt...}).
+ * Reliée à sa langue, son pays et son lieu de tournage, ainsi qu'à ses genres,
+ * ses réalisateurs et ses rôles.
+ */
 @Entity
 @Table(name = "FILM")
 public class Film {

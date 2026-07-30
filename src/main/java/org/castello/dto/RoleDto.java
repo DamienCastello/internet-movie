@@ -2,6 +2,7 @@ package org.castello.dto;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
+/** DTO miroir d'un rôle du JSON : le nom du personnage et l'acteur qui l'interprète. */
 @JsonIgnoreProperties(ignoreUnknown = true)
 public class RoleDto {
     private String characterName;

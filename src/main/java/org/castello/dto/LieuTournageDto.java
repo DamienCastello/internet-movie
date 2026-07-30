@@ -2,6 +2,7 @@ package org.castello.dto;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
+/** DTO miroir du bloc « lieuTournage » du JSON (ville, état/département, pays). */
 @JsonIgnoreProperties(ignoreUnknown = true)
 public class LieuTournageDto {
     private String ville;

@@ -14,6 +14,12 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+/**
+ * Service d'intégration : importe la liste des {@link FilmDto} (issus du JSON) en base.
+ * <p>Toute l'insertion se déroule dans une seule transaction. Les entités de référence
+ * (genres, langues, pays, lieux, personnes) sont dédupliquées à la volée via des caches
+ * mémoire, selon le principe « find-or-create ».</p>
+ */
 public class IntegrationService {
     private final EntityManager em;
     private final GenreDao genreDao;
@@ -46,6 +52,10 @@ public class IntegrationService {
         this.filmDao = new FilmDao(em);
     }
 
+    /**
+     * Importe tous les films en base, dans une transaction unique (rollback en cas d'erreur).
+     * @param films la liste des films à intégrer
+     */
     public void importer(List<FilmDto> films) {
         em.getTransaction().begin();
         try {

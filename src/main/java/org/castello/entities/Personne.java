@@ -6,6 +6,10 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Entité représentant une personne (acteur et/ou réalisateur, non distingués par héritage).
+ * Clé primaire : l'identifiant IMDB ({@code nm...}).
+ */
 @Entity
 @Table(name = "PERSONNE")
 public class Personne {
